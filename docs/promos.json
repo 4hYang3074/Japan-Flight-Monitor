@@ -35,9 +35,35 @@
   "4e84d7f08005": "2026-10-27T04:05:21+00:00",
   "31c8157cb485": "2026-10-28T07:44:05+00:00",
   "6dac46f67a9d": "2026-11-06T10:44:22+00:00",
-  "60da2fc04e76": "2026-11-16T08:32:51+00:00"
+  "60da2fc04e76": "2026-11-16T08:32:51+00:00",
+  "f155daf4c67f": "2026-11-30T09:46:24+00:00",
+  "a66658b286fa": "2026-11-30T09:46:24+00:00"
  },
  "new_history": [
+  {
+   "source": "AirAsia 官方新闻室",
+   "title": "AirAsia Celebrates Its 25th Birthday with a Massive Promo! 25% Off* All Seats, All Flights",
+   "detail": "Over the past 25 years, AirAsia has never stopped connecting every journey with great-value fares and an extensive route network. To celebrate its 25th birthday, AirAsia is giving back in full with th",
+   "url": "https://newsroom.airasia.com/news/airasia-celebrates-its-25th-birthday-with-a-massive-promo-25-off-all-seats-all-flights",
+   "published": "2026-11-30",
+   "deadline": "2026-12-08",
+   "expired": false,
+   "id": "f155daf4c67f",
+   "relevant": true,
+   "found_at": "2026-11-30T09:46:24+00:00"
+  },
+  {
+   "source": "AirAsia 官方新闻室",
+   "title": "AirAsia celebrates its 25th Birthday with 25% off* all seats on all flights",
+   "detail": "AirAsia is celebrating a quarter century of connecting people through affordable fares and an extensive network with 25% off* on all seats across all flights, available from today until 8 December 202",
+   "url": "https://newsroom.airasia.com/news/airasia-celebrates-its-25th-birthday-with-25-off-all-seats-on-all-flights",
+   "published": "2026-11-30",
+   "deadline": "2026-12-08",
+   "expired": false,
+   "id": "a66658b286fa",
+   "relevant": true,
+   "found_at": "2026-11-30T09:46:24+00:00"
+  },
   {
    "source": "AirAsia 官方新闻室",
    "title": "AirAsia offers Singapore travellers more flexibility and savings with up to 30% off* All Seats, All Flights sale",
@@ -74,10 +100,32 @@
    "found_at": "2026-10-07T04:55:54+00:00"
   }
  ],
- "errors": [
-  "https://newsroom.airasia.com/news?format=rss: ParseError: undefined entity: line 328, column 3580"
- ],
+ "errors": [],
  "current": [
+  {
+   "source": "AirAsia 官方新闻室",
+   "title": "AirAsia Celebrates Its 25th Birthday with a Massive Promo! 25% Off* All Seats, All Flights",
+   "detail": "Over the past 25 years, AirAsia has never stopped connecting every journey with great-value fares and an extensive route network. To celebrate its 25th birthday, AirAsia is giving back in full with th",
+   "url": "https://newsroom.airasia.com/news/airasia-celebrates-its-25th-birthday-with-a-massive-promo-25-off-all-seats-all-flights",
+   "published": "2026-11-30",
+   "deadline": "2026-12-08",
+   "expired": false,
+   "id": "f155daf4c67f",
+   "relevant": true,
+   "found_at": "2026-11-30T09:46:24+00:00"
+  },
+  {
+   "source": "AirAsia 官方新闻室",
+   "title": "AirAsia celebrates its 25th Birthday with 25% off* all seats on all flights",
+   "detail": "AirAsia is celebrating a quarter century of connecting people through affordable fares and an extensive network with 25% off* on all seats across all flights, available from today until 8 December 202",
+   "url": "https://newsroom.airasia.com/news/airasia-celebrates-its-25th-birthday-with-25-off-all-seats-on-all-flights",
+   "published": "2026-11-30",
+   "deadline": "2026-12-08",
+   "expired": false,
+   "id": "a66658b286fa",
+   "relevant": true,
+   "found_at": "2026-11-30T09:46:24+00:00"
+  },
   {
    "source": "AirAsia 官方新闻室",
    "title": "AirAsia Philippines launches biggest 11.11 Fly-Thru sale to new destinations in India, Kazakhstan and the Maldives",
@@ -87,6 +135,17 @@
    "deadline": null,
    "expired": false,
    "id": "6dac46f67a9d",
+   "relevant": false
+  },
+  {
+   "source": "AirAsia 官方新闻室",
+   "title": "AirAsia rolls out exclusive Asean travel deals with fares from RM119* and up to 30% off Value Pack",
+   "detail": "AirAsia is rolling out an exclusive Asean travel deal, with fares from RM119*, giving travellers more opportunities to explore destinations across its extensive network. With travel available through ",
+   "url": "https://newsroom.airasia.com/news/airasia-rolls-out-exclusive-asean-travel-deals-with-fares-from-rm119-and-up-to-30-off-value-pack",
+   "published": "2026-11-16",
+   "deadline": null,
+   "expired": false,
+   "id": "60da2fc04e76",
    "relevant": false
   },
   {
@@ -120,5 +179,5 @@
    "relevant": false
   }
  ],
- "updated_at": "2026-11-27T12:02:10+00:00"
+ "updated_at": "2026-11-30T09:46:24+00:00"
 }
