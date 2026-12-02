@@ -909,5 +909,31 @@
 }
 ],
 "alerted": []
+},
+{
+"at": "2026-12-02T04:23:08+00:00",
+"slot": "周三 12:23",
+"only": [
+"D7"
+],
+"errors": 0,
+"routes": [
+{
+"route": "KUL-KIX",
+"combos": 95,
+"compared": 83,
+"cheaper": 0,
+"pricier": 45,
+"avg_diff_pct": 2.95,
+"cheapest": {
+"p": 2279,
+"od": "2027-04-13",
+"n": 6,
+"dep": "02:20"
+},
+"best_drop": null
+}
+],
+"alerted": []
 }
 ]
