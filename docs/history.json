@@ -5135,5 +5135,82 @@
 "median": 3107,
 "avg": 3107,
 "min_od": "2027-03-21"
+},
+{
+"date": "2026-12-02",
+"route": "KUL-KIX",
+"airline": "混搭（去回不同航司）",
+"n": 28,
+"min": 3805,
+"max": 6767,
+"median": 5288,
+"avg": 5316,
+"min_od": "2027-04-06"
+},
+{
+"date": "2026-12-02",
+"route": "KUL-KIX",
+"airline": "AirAsia X",
+"n": 25,
+"min": 2280,
+"max": 3274,
+"median": 2464,
+"avg": 2555,
+"min_od": "2027-04-13"
+},
+{
+"date": "2026-12-02",
+"route": "KUL-KIX",
+"airline": "Malaysia Airlines",
+"n": 26,
+"min": 5545,
+"max": 9830,
+"median": 7788,
+"avg": 7633,
+"min_od": "2027-04-16"
+},
+{
+"date": "2026-12-02",
+"route": "SIN-KIX",
+"airline": "Singapore Airlines",
+"n": 31,
+"min": 2906,
+"max": 5091,
+"median": 3684,
+"avg": 3893,
+"min_od": "2027-04-14"
+},
+{
+"date": "2026-12-02",
+"route": "SIN-KIX",
+"airline": "混搭（去回不同航司）",
+"n": 32,
+"min": 2475,
+"max": 6505,
+"median": 3608,
+"avg": 3600,
+"min_od": "2027-03-22"
+},
+{
+"date": "2026-12-02",
+"route": "SIN-KIX",
+"airline": "Scoot",
+"n": 30,
+"min": 2112,
+"max": 3280,
+"median": 2417,
+"avg": 2467,
+"min_od": "2027-04-12"
+},
+{
+"date": "2026-12-02",
+"route": "SIN-KIX",
+"airline": "Peach Aviation",
+"n": 2,
+"min": 2661,
+"max": 3113,
+"median": 2887,
+"avg": 2887,
+"min_od": "2027-03-20"
 }
 ]
